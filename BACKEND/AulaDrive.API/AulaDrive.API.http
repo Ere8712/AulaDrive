@@ -1,0 +1,6 @@
+@AulaDrive.API_HostAddress = http://localhost:5039
+
+GET {{AulaDrive.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

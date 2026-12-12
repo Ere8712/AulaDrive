@@ -1,0 +1,19 @@
+# Archivos de macOS
+.DS_Store
+__MACOSX/
+
+# Compilación de .NET / C#
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Secretos y configuración local
+**/appsettings.json
+**/appsettings.Development.json
+
+# Frontend
+**/node_modules/
+**/dist/
+.env
