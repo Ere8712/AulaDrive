@@ -15,17 +15,17 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: ./auladrive/frontend
+        working-directory: ./FRONTEND
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: 'npm'
-          cache-dependency-path: ./auladrive/frontend/package-lock.json
+          cache-dependency-path: ./FRONTEND/package-lock.json
       - run: npm ci
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./auladrive/frontend/dist
+          path: ./FRONTEND/dist
       - uses: actions/deploy-pages@v4
